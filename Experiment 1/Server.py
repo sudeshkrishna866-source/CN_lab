@@ -47,3 +47,10 @@ while True:
 
     # Close this client connection
     client_socket.close()
+
+
+# DNS Server is running...
+# Waiting for client connection...
+# Connected to: ('127.0.0.1', 65088)
+# Received domain: www.google.com
+# Response sent: IP Address(es): 142.251.151.119, 142.251.152.119, 142.251.154.119, 142.251.157.119, 142.251.156.119, 142.251.155.119, 142.251.150.119, 142.251.153.119
