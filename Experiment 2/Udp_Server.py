@@ -24,3 +24,16 @@ while True:
     # Prepare and send response
     response = "Message received by UDP Server"
     server_socket.sendto(response.encode(), client_address)
+
+
+
+# Output : 
+
+# UDP Server is running...
+# Waiting for client messages...
+# Client: www.google.com
+# Client Address: ('127.0.0.1', 60895)
+# Client: www.google.com
+# Client Address: ('127.0.0.1', 60895)
+# Client: www.google.com
+# Client Address: ('127.0.0.1', 53135)
