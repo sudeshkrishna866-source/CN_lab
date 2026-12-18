@@ -34,3 +34,12 @@ except OSError as error:
 finally:
 # Close connection
     client_socket.close()
+
+
+
+
+# Output:
+# Enter domain name: www.google.com
+
+# DNS Resolution Result:
+# IP Address(es): 142.251.151.119, 142.251.152.119, 142.251.154.119, 142.251.157.119, 142.251.156.119, 142.251.155.119, 142.251.150.119, 142.251.153.119
