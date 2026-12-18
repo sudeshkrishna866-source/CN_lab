@@ -25,3 +25,11 @@ while True:
     print("Server Response:", response.decode())
 
 client_socket.close()
+
+
+# Output : 
+
+# UDP Client Started
+# Enter message (exit to quit): www.google.com
+# Server Response: Message received by UDP Server
+# Enter message (exit to quit): 
