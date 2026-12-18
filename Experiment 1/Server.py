@@ -49,6 +49,10 @@ while True:
     client_socket.close()
 
 
+
+
+# Output:
+
 # DNS Server is running...
 # Waiting for client connection...
 # Connected to: ('127.0.0.1', 65088)
